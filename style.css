@@ -2477,3 +2477,55 @@ footer {
     margin-left: 4px;
     border-radius: 2px;
 }
+
+.project-link.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  background: transparent;
+  color: #00ff88; /* vert par défaut */
+  border: 2px solid #00ff88;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  margin-top: auto;
+  align-items: flex-end;
+  width: fit-content;
+  transition: all 0.3s ease;
+}
+.project-link.btn:hover {
+  background: #00ff88;
+  color: #0a0a0a; /* texte noir au hover pour qu'on le voie */
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(0, 255, 136, 0.3);
+}
+.project-link.btn:hover i {
+  transform: translateX(4px);
+}
+
+@media (max-width: 768px) {
+    /* 1. On force la carte du projet à empiler ses blocs verticalement */
+    #projects .project {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: flex-start !important; /* Aligne tout le monde à gauche */
+        position: relative !important;
+    }
+
+    /* 2. On s'assure que le contenu prend bien toute la largeur */
+    #projects .project-content {
+        width: 100% !important;
+        display: flex !important;
+        flex-direction: column !important;
+    }
+
+    /* 3. On gère le bouton pour qu'il se pose proprement en bas à gauche */
+    #projects .project-link {
+        position: static !important; /* Annule un éventuel position: absolute de la version desktop */
+        order: 3 !important; /* Force le bouton à se mettre après le contenu */
+        width: max-content !important; /* Le bouton prend uniquement la taille de son texte */
+        margin-top: 15px !important; /* Espace entre les technos et le bouton */
+        align-self: flex-start !important; /* Calé rigoureusement à gauche */
+    }
+}

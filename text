@@ -1,0 +1,65 @@
+ <section id="projects" class="container">
+    <h2 data-aos="fade-up">Projets <span>Récents</span></h2>
+    
+    <div class="projects">
+        <!-- PROJET 001 -->
+        <div class="project" data-aos="fade-up" data-aos-delay="0">
+            <div class="project-number">001</div>
+            
+            <div class="project-content">
+                <h3>FINANEX Landing Page</h3>
+                <p>Site vitrine moderne pour services financiers. Design responsive + formulaire connecté.</p>
+                <div class="project-tags">
+                    <span class="tag">HTML5</span>
+                    <span class="tag">CSS3</span>
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">Formspree</span>
+                </div>
+
+                <a href="https://site-finanex.netlify.app/" target="_blank" rel="noopener" class="project-link btn">
+                   Voir le projet <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- PROJET 002 -->
+        <div class="project" data-aos="fade-up" data-aos-delay="100">
+            <div class="project-number">002</div>
+            
+            <div class="project-content">
+                <h3>Site Restaurant Concept</h3>
+                <p>Projet personnel : refonte moderne d'un site de restaurant. Menu interactif, galerie photos.</p>
+                <div class="project-tags">
+                    <span class="tag">HTML</span>
+                    <span class="tag">CSS</span>
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">Responsive</span>
+                </div>
+            </div>
+            
+            <a href="#" class="project-link">
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+
+        <!-- PROJET 003 -->
+        <div class="project" data-aos="fade-up" data-aos-delay="200">
+            <div class="project-number">003</div>
+            
+            <div class="project-content">
+                <h3>Portfolio Personnel</h3>
+                <p>Mon portfolio actuel avec animations AOS, dark mode et sections dynamiques.</p>
+                <div class="project-tags">
+                    <span class="tag">HTML</span>
+                    <span class="tag">CSS</span>
+                    <span class="tag">JS</span>
+                    <span class="tag">AOS</span>
+                </div>
+            </div>
+            
+            <a href="#" class="project-link">
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+    </div>
+    </section>
